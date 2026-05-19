@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+*.local
+*.secret
+*.key
+*.pem
+node_modules/
+__pycache__/
+.venv/
